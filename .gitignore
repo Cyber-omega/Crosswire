@@ -1,0 +1,28 @@
+# Environment files and local secrets (never commit)
+.env
+.env.*
+!.env.example
+*.local
+
+# Dependencies and build output
+node_modules/
+build/
+dist/
+coverage/
+
+# Python artifacts (legacy/companion tooling)
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Uploaded datasets (keep directory placeholders only)
+backend/uploads/*
+!backend/uploads/.gitkeep
+uploads/*
+!uploads/.gitkeep
+
+# OS, logs, and browser test artifacts
+.DS_Store
+*.log
+.playwright-cli/
